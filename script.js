@@ -310,9 +310,8 @@ function mostrarCarrito() {
     subtotal = subtotal + (carrito[i].precio * carrito[i].cantidad);
   }
 
-  // CORREGIDO: antes decia "* 0.15" y usaba una variable "iva" que nunca
   // se habia declarado, lo que rompia toda la funcion con un ReferenceError.
-  var impuesto = subtotal * 0.12;
+  var impuesto = subtotal * 0.15;
   var total = subtotal + impuesto;
 
   textoSubtotal.textContent = "$" + subtotal.toFixed(2);
@@ -387,7 +386,7 @@ botonComprar.addEventListener("click", function() {
   for (var i = 0; i < carrito.length; i++) {
     subtotal = subtotal + (carrito[i].precio * carrito[i].cantidad);
   }
-  var impuesto = subtotal * 0.12;
+  var impuesto = subtotal * 0.15;
   var total = subtotal + impuesto;
 
   alert("Compra realizada con exito!\n\nTotal: $" + total.toFixed(2) + "\nGracias por tu compra.");
