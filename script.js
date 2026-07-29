@@ -1,5 +1,4 @@
 //definicion de articulos
-
 var productos = [
   {
     nombre: "Laptop Gaming Pro 15",
@@ -74,6 +73,36 @@ var productos = [
     imagen: "https://m.media-amazon.com/images/I/71YTiZt1jUL._AC_UF894,1000_QL80_.jpg"
   }
 ];
+
+// ✨ MODO OSCURO ✨
+
+// Variable para guardar el estado del modo oscuro
+var modoOscuroEncendido = false;
+
+// Obtener el boton del HTML
+var botonModo = document.getElementById("modoOscuro");
+
+// Cuando el usuario hace clic en el boton
+botonModo.addEventListener("click", function() {
+
+  console.log("Se hizo clic en modo oscuro");
+
+  // Si el modo oscuro esta encendido, apagarlo
+  if (modoOscuroEncendido == true) {
+    document.body.classList.remove("dark-mode");
+    botonModo.textContent = "🌚 Modo oscuro";
+    modoOscuroEncendido = false;
+    console.log("Modo oscuro apagado");
+  } else {
+    // Si no, encenderlo
+    document.body.classList.add("dark-mode");
+    botonModo.textContent = "☀️ Modo claro";
+    modoOscuroEncendido = true;
+    console.log("Modo oscuro encendido");
+  }
+
+});
+
 //definicion del carrito
 var carrito = [];
 

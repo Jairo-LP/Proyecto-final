@@ -19,6 +19,59 @@ body {
   right: -5px;
   font-size: 0.7rem;
 }
+
+/* modo oscuro */
+
+body {
+    background-color: white;
+    color: black;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+}
+.dark-mode {
+    background-color: #1b1b1b;
+    color: white;
+}
+body .bg-light border-bottom py-3{
+ background-color: white;
+    color: black;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+}
+
+.dark-mode .bg-light border-bottom py-3{
+  background-color: #1b1b1b;
+  color: white;
+}
+
+.dark-mode .navbar {
+  background-color: #111111 !important;
+}
+
+.dark-mode .card {
+  background-color: #2d2d2d;
+  color: white;
+  border-color: #444;
+}
+
+.dark-mode .offcanvas {
+  background-color: #2d2d2d;
+  color: white;
+}
+
+.dark-mode .bg-light {
+  background-color: #222222 !important;
+}
+
+/* esto lo copie de internet no se si esta bien */
+.dark-mode .text-muted {
+  color: #aaaaaa !important;
+}
+
+.dark-mode footer {
+  background-color: #111111 !important;
+}
+
 /*botenes de busqueda*/
 .boton-categoria {
   white-space: nowrap;
