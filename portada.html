@@ -48,7 +48,7 @@
     </nav>
 
   
-    <section class="bg-dark text-white py-5">
+    <section class="hero-section text-white py-5">
 
         <div class="container">
 
@@ -56,26 +56,51 @@
 
                 <div class="col-lg-6">
 
+                    <span class="badge bg-primary bg-opacity-50 mb-3 px-3 py-2 rounded-pill">
+                        <i class="bi bi-lightning-fill"></i> Nuevos productos cada semana
+                    </span>
+
                     <h1 class="display-4 fw-bold">
-                        Bienvenido a TiendaExpress
+                        Bienvenido a <span class="text-primary">TiendaExpress</span>
                     </h1>
 
-                    <p class="lead mt-3">
-                        Compra productos de tecnología, ropa, hogar y deportes
+                    <p class="lead mt-3 text-white text-opacity-75">
+                        Compra productos de <span class="fw-semibold">tecnología, ropa, hogar y deportes</span>
                         al mejor precio.
                     </p>
 
-                    <a href="index.html" class="btn btn-light btn-lg mt-3">
-                        <i class="bi bi-cart-fill"></i>
-                        Explorar Tienda
-                    </a>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="index.html" class="btn btn-primary btn-lg px-4">
+                            <i class="bi bi-cart-fill"></i>
+                            Explorar Tienda
+                        </a>
+                        <a href="#categorias" class="btn btn-outline-light btn-lg px-4">
+                            <i class="bi bi-grid"></i>
+                            Categorías
+                        </a>
+                    </div>
+
+                    <div class="d-flex gap-4 mt-4">
+                        <div>
+                            <h3 class="fw-bold text-primary mb-0">+10</h3>
+                            <small class="text-white text-opacity-50">Productos</small>
+                        </div>
+                        <div>
+                            <h3 class="fw-bold text-primary mb-0">+2K</h3>
+                            <small class="text-white text-opacity-50">Clientes</small>
+                        </div>
+                        <div>
+                            <h3 class="fw-bold text-primary mb-0">95%</h3>
+                            <small class="text-white text-opacity-50">Satisfacción</small>
+                        </div>
+                    </div>
 
                 </div>
 
                 <div class="col-lg-6 text-center">
 
                     <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?w=700"
-                        class="img-fluid rounded shadow">
+                        class="img-fluid rounded-4 shadow-lg">
 
                 </div>
 
@@ -86,25 +111,33 @@
     </section>
 
 
-    <section class="container py-5">
+    <section class="container py-5" id="categorias">
 
-        <h2 class="text-center mb-5">
+        <h2 class="text-center mb-2 fw-bold">
             Categorías
         </h2>
+        <p class="text-center text-muted mb-5">
+            Encuentra lo que buscas en nuestras categorías
+        </p>
 
         <div class="row g-4">
 
             <div class="col-md-3">
 
-                <div class="card text-center shadow h-100">
+                <div class="card tarjeta-categoria text-center shadow-sm h-100">
 
-                    <div class="card-body">
+                    <div class="card-body py-5">
 
-                        <i class="bi bi-laptop display-3"></i>
+                        <div class="bg-primary bg-opacity-10 d-inline-flex p-3 rounded-3 mb-3">
+                            <i class="bi bi-laptop display-4 text-primary"></i>
+                        </div>
 
-                        <h4 class="mt-3">
+                        <h4 class="mt-3 fw-bold">
                             Electrónica
                         </h4>
+                        <p class="text-muted small mb-0">
+                            Computadoras, audífonos y más
+                        </p>
 
                     </div>
 
@@ -114,15 +147,20 @@
 
             <div class="col-md-3">
 
-                <div class="card text-center shadow h-100">
+                <div class="card tarjeta-categoria text-center shadow-sm h-100">
 
-                    <div class="card-body">
+                    <div class="card-body py-5">
 
-                        <i class="bi bi-handbag display-3"></i>
+                        <div class="bg-success bg-opacity-10 d-inline-flex p-3 rounded-3 mb-3">
+                            <i class="bi bi-handbag display-4 text-success"></i>
+                        </div>
 
-                        <h4 class="mt-3">
+                        <h4 class="mt-3 fw-bold">
                             Ropa
                         </h4>
+                        <p class="text-muted small mb-0">
+                            Camisetas, mochilas y más
+                        </p>
 
                     </div>
 
@@ -132,15 +170,20 @@
 
             <div class="col-md-3">
 
-                <div class="card text-center shadow h-100">
+                <div class="card tarjeta-categoria text-center shadow-sm h-100">
 
-                    <div class="card-body">
+                    <div class="card-body py-5">
 
-                        <i class="bi bi-house display-3"></i>
+                        <div class="bg-warning bg-opacity-10 d-inline-flex p-3 rounded-3 mb-3">
+                            <i class="bi bi-house display-4 text-warning"></i>
+                        </div>
 
-                        <h4 class="mt-3">
+                        <h4 class="mt-3 fw-bold">
                             Hogar
                         </h4>
+                        <p class="text-muted small mb-0">
+                            Lámparas, sartenes y más
+                        </p>
 
                     </div>
 
@@ -150,15 +193,20 @@
 
             <div class="col-md-3">
 
-                <div class="card text-center shadow h-100">
+                <div class="card tarjeta-categoria text-center shadow-sm h-100">
 
-                    <div class="card-body">
+                    <div class="card-body py-5">
 
-                        <i class="bi bi-bicycle display-3"></i>
+                        <div class="bg-danger bg-opacity-10 d-inline-flex p-3 rounded-3 mb-3">
+                            <i class="bi bi-bicycle display-4 text-danger"></i>
+                        </div>
 
-                        <h4 class="mt-3">
+                        <h4 class="mt-3 fw-bold">
                             Deportes
                         </h4>
+                        <p class="text-muted small mb-0">
+                            Zapatillas, balones y más
+                        </p>
 
                     </div>
 
@@ -176,17 +224,26 @@
 
         <div class="container">
 
-            <div class="row text-center">
+            <h2 class="text-center mb-2 fw-bold">
+                ¿Por qué elegirnos?
+            </h2>
+            <p class="text-center text-muted mb-5">
+                La mejor experiencia de compra online
+            </p>
 
-                <div class="col-md-4">
+            <div class="row g-4 text-center">
 
-                    <i class="bi bi-truck display-4 text-primary"></i>
+                <div class="col-md-4 animado">
 
-                    <h4 class="mt-3">
+                    <div class="icono-feature bg-primary bg-opacity-10">
+                        <i class="bi bi-truck display-5 text-primary"></i>
+                    </div>
+
+                    <h4 class="mt-4 fw-bold">
                         Envíos rápidos
                     </h4>
 
-                    <p>
+                    <p class="text-muted">
                         Recibe tus pedidos de forma rápida y segura.
                     </p>
 
@@ -194,27 +251,31 @@
 
                 <div class="col-md-4">
 
-                    <i class="bi bi-shield-lock display-4 text-success"></i>
+                    <div class="icono-feature bg-success bg-opacity-10">
+                        <i class="bi bi-shield-lock display-5 text-success"></i>
+                    </div>
 
-                    <h4 class="mt-3">
+                    <h4 class="mt-4 fw-bold">
                         Pagos seguros
                     </h4>
 
-                    <p>
+                    <p class="text-muted">
                         Protegemos todas tus compras.
                     </p>
 
                 </div>
 
-                <div class="col-md-4">
+                <div class="col-md-4 animado">
 
-                    <i class="bi bi-star-fill display-4 text-warning"></i>
+                    <div class="icono-feature bg-warning bg-opacity-10">
+                        <i class="bi bi-star-fill display-5 text-warning"></i>
+                    </div>
 
-                    <h4 class="mt-3">
+                    <h4 class="mt-4 fw-bold">
                         Calidad garantizada
                     </h4>
 
-                    <p>
+                    <p class="text-muted">
                         Productos seleccionados para ofrecer la mejor experiencia.
                     </p>
 
@@ -227,19 +288,24 @@
     </section>
 
 
-    <section class="container text-center py-5">
+    <section class="container py-5">
 
-        <h2>
-            ¿Listo para comenzar?
-        </h2>
+        <div class="cta-section text-white text-center p-5">
 
-        <p class="mb-4">
-            Explora nuestro catálogo y encuentra el producto perfecto para ti.
-        </p>
+            <h2 class="fw-bold display-6">
+                ¿Listo para comenzar?
+            </h2>
 
-        <a href="index.html" class="btn btn-dark btn-lg">
-            Ir a la Tienda
-        </a>
+            <p class="mb-4 text-white text-opacity-75 lead">
+                Explora nuestro catálogo y encuentra el producto perfecto para ti.
+            </p>
+
+            <a href="index.html" class="btn btn-primary btn-lg px-5">
+                <i class="bi bi-arrow-right"></i>
+                Ir a la Tienda
+            </a>
+
+        </div>
 
     </section>
 
